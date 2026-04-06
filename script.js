@@ -363,7 +363,14 @@ function initParallaxScrolling() {
     window.addEventListener('scroll', requestTick, { passive: true });
 }
 
-// Language Switch Functionality
+/**
+ * Initializes language switching for the website interface.
+ * Adds click handlers to language buttons and updates translated
+ * text content in the hero section, navigation, and footer.
+ *
+ * @function initLanguageSwitch
+ * @returns {void}
+ */
 function initLanguageSwitch() {
     const langButtons = document.querySelectorAll('.lang-btn');
     const translations = {
@@ -778,7 +785,14 @@ function initScrollAnimations() {
     document.head.appendChild(style);
 }
 
-// Fixed number counters for results section
+/**
+ * Initializes animated counters in the results section.
+ * Starts number animation when target elements become visible
+ * in the viewport and prevents repeated animation.
+ *
+ * @function initNumberCounters
+ * @returns {void}
+ */
 function initNumberCounters() {
     const counterElements = document.querySelectorAll('.result-number[data-target]');
     const counterObserver = new IntersectionObserver((entries) => {
@@ -1024,7 +1038,14 @@ function initParticles() {
     }
 }
 
-// Enhanced mobile menu functionality
+/**
+ * Initializes the mobile navigation menu.
+ * Handles menu opening and closing, backdrop creation,
+ * keyboard closing via Escape, and body scroll locking on mobile devices.
+ *
+ * @function initMobileMenu
+ * @returns {void}
+ */
 function initMobileMenu() {
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const navLinks = document.querySelector('.nav-links');
@@ -1161,7 +1182,14 @@ function initMobileMenu() {
     document.head.appendChild(style);
 }
 
-// Enhanced smooth scroll for navigation links
+/**
+ * Initializes smooth scrolling for internal anchor links.
+ * Intercepts navigation clicks, scrolls to the target section
+ * with animation, and updates the URL hash.
+ *
+ * @function initSmoothScroll
+ * @returns {void}
+ */
 function initSmoothScroll() {
     const navLinks = document.querySelectorAll('a[href^="#"]');
     
@@ -1334,7 +1362,14 @@ function initNavigationHighlighting() {
     sections.forEach(section => observer.observe(section));
 }
 
-// Accessibility enhancements
+/**
+ * Initializes accessibility enhancements for the interface.
+ * Adds visible focus styles, improves keyboard navigation,
+ * configures accessible labels, and inserts a skip link.
+ *
+ * @function initAccessibilityFeatures
+ * @returns {void}
+ */
 function initAccessibilityFeatures() {
     // Enhanced focus management
     const focusableElements = document.querySelectorAll('button, a, input, select, textarea, [tabindex]:not([tabindex="-1"])');
