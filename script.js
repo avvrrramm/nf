@@ -362,7 +362,6 @@ function initParallaxScrolling() {
     
     window.addEventListener('scroll', requestTick, { passive: true });
 }
-
 /**
  * Initializes language switching for the website interface.
  * Adds click handlers to language buttons and updates translated
@@ -784,7 +783,6 @@ function initScrollAnimations() {
     `;
     document.head.appendChild(style);
 }
-
 /**
  * Initializes animated counters in the results section.
  * Starts number animation when target elements become visible
